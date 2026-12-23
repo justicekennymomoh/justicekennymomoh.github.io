@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" role="img" aria-labelledby="spri-cmp-title spri-cmp-desc">
+  <title id="spri-cmp-title">SPRI Decision 1 and Decision 2 evidence comparison</title>
+  <desc id="spri-cmp-desc">Explanatory diagram from the fictional Northbridge Mutual Insurance demonstration, not an application screenshot. Decision 1 remains pinned to Policy v1 and Evaluation v1 while its successor Decision 2 uses Policy v2 and Evaluation v2 after human reassessment.</desc>
+  <defs>
+    <marker id="arr-spri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0F5257" />
+    </marker>
+    <style>
+      .cmp-kicker { font: 700 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; letter-spacing: 0.04em; }
+      .cmp-sub { font: 400 13px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .cmp-badge { font: 700 11.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; letter-spacing: 0.04em; }
+      .cmp-h1 { font: 600 24px 'Fraunces', Georgia, serif; fill: #141923; }
+      .cmp-lead { font: 600 14px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #141923; }
+      .cmp-pill { font: 700 14px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; }
+      .cmp-body { font: 400 12.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .cmp-mid { font: 700 11.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; letter-spacing: 0.04em; }
+      .cmp-foot { font: 500 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="390" rx="14" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.2" />
+
+  <text x="32" y="36" class="cmp-kicker">SPRI · GOVERNED DECISION LINEAGE</text>
+  <text x="32" y="60" class="cmp-sub">Explanatory comparison derived from the fictional Northbridge demonstration. Not an interface screenshot.</text>
+
+  <!-- DECISION 1 -->
+  <rect x="32" y="84" width="406" height="248" rx="10" fill="#FAF8F5" stroke="#C6DFDF" stroke-width="1.5" />
+  <text x="54" y="114" class="cmp-badge">01 · ORIGINAL</text>
+  <text x="54" y="146" class="cmp-h1">Decision 1</text>
+  <text x="54" y="172" class="cmp-lead">Approved with conditions</text>
+
+  <rect x="54" y="190" width="362" height="38" rx="6" fill="#F2F7F7" stroke="#C6DFDF" />
+  <text x="70" y="214" class="cmp-pill">Policy v1  +  Evaluation v1</text>
+
+  <text x="54" y="256" class="cmp-body">Claire Bennett: confirmed individual authority</text>
+  <text x="54" y="280" class="cmp-body">Original conditions and evidence preserved</text>
+  <text x="54" y="304" class="cmp-body">Historical record stays attached to v1 files</text>
+
+  <!-- CONNECTOR -->
+  <text x="500" y="182" class="cmp-mid" text-anchor="middle">HUMAN</text>
+  <text x="500" y="198" class="cmp-mid" text-anchor="middle">REVIEW</text>
+  <line x1="450" y1="210" x2="546" y2="210" stroke="#0F5257" stroke-width="2.4" marker-end="url(#arr-spri)" />
+
+  <!-- DECISION 2 -->
+  <rect x="562" y="84" width="406" height="248" rx="10" fill="#FFFFFF" stroke="#0F5257" stroke-width="1.6" />
+  <text x="584" y="114" class="cmp-badge">02 · SUCCESSOR</text>
+  <text x="584" y="146" class="cmp-h1">Decision 2</text>
+  <text x="584" y="172" class="cmp-lead">Successor decision after review</text>
+
+  <rect x="584" y="190" width="362" height="38" rx="6" fill="#F2F7F7" stroke="#0F5257" />
+  <text x="600" y="214" class="cmp-pill">Policy v2  +  Evaluation v2</text>
+
+  <text x="584" y="256" class="cmp-body">Updated evidence and human reassessment</text>
+  <text x="584" y="280" class="cmp-body">New baseline recorded cleanly in lineage</text>
+  <text x="584" y="304" class="cmp-body">Decision 1 remains unchanged</text>
+
+  <!-- FOOTER -->
+  <rect x="32" y="346" width="936" height="28" rx="6" fill="#F2F7F7" />
+  <text x="48" y="365" class="cmp-foot">Historical evidence remains pinned to the original decision; a successor records what changed without rewriting history.</text>
+</svg>

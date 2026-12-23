@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="fix-ai-arch-title fix-ai-arch-desc">
+  <title id="fix-ai-arch-title">Fixstant Marketplace AI Matching, Separate Identity Verification, Screening and Human Decision Architecture</title>
+  <desc id="fix-ai-arch-desc">Conceptual workflow diagram showing customer requests supported by internal Google Gemini API matching, alongside two separate administrative inputs to Human Operations Review: human-reviewed four-pillar identity verification records and advisory Gemini suspicious account screening.</desc>
+  <defs>
+    <marker id="fxa-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#B45309" />
+    </marker>
+    <marker id="fxa-arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#1D3557" />
+    </marker>
+    <style>
+      .fxa-kicker { font: 700 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #B45309; letter-spacing: 0.04em; }
+      .fxa-h1 { font: 600 21px 'Fraunces', Georgia, serif; fill: #141923; }
+      .fxa-sub { font: 400 12.6px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .fxa-tag { font: 700 10.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #B45309; letter-spacing: 0.03em; }
+      .fxa-tag-b { font: 700 10.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #1D3557; letter-spacing: 0.03em; }
+      .fxa-box-t { font: 700 13.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #141923; }
+      .fxa-box-p { font: 400 11.4px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .fxa-arr-lbl { font: 600 10px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #1D3557; }
+      .fxa-dark-k { font: 700 11px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #FDE68A; letter-spacing: 0.03em; }
+      .fxa-dark-t { font: 700 14.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #FFFFFF; }
+      .fxa-dark-p { font: 400 11.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #E5E7EB; }
+      .fxa-foot { font: 500 11.3px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="500" rx="14" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.2" />
+
+  <text x="32" y="35" class="fxa-kicker">Fixstant · Applied AI and Human Oversight Architecture</text>
+  <text x="32" y="63" class="fxa-h1">From Unstructured Marketplace Inputs to Human-Reviewed Decisions</text>
+  <text x="32" y="84" class="fxa-sub">How internal Google Gemini API matching and advisory account screening sat alongside separate human-reviewed identity verification.</text>
+
+  <!-- TOP ROW: SERVICE MATCHING TRACK -->
+  <rect x="32" y="102" width="214" height="118" rx="10" fill="#FDF8F0" stroke="#EED6B5" stroke-width="1.2" />
+  <text x="46" y="123" class="fxa-tag">01 · CUSTOMER INPUT</text>
+  <text x="46" y="144" class="fxa-box-t">Unstructured Request</text>
+  <text x="46" y="164" class="fxa-box-p">Plain-language fault notes,</text>
+  <text x="46" y="180" class="fxa-box-p">locality, preferred timing,</text>
+  <text x="46" y="196" class="fxa-box-p">and optional reference</text>
+  <text x="46" y="212" class="fxa-box-p">photographs.</text>
+
+  <line x1="246" y1="161" x2="268" y2="161" stroke="#B45309" stroke-width="1.8" marker-end="url(#fxa-arr-amber)" />
+
+  <rect x="272" y="102" width="224" height="118" rx="10" fill="#FAF8F5" stroke="#B45309" stroke-width="1.4" />
+  <text x="286" y="123" class="fxa-tag">02 · GEMINI API WORKFLOW</text>
+  <text x="286" y="144" class="fxa-box-t">Context Interpretation</text>
+  <text x="286" y="164" class="fxa-box-p">Maps fault context to the</text>
+  <text x="286" y="180" class="fxa-box-p">right trade category across</text>
+  <text x="286" y="196" class="fxa-box-p">50+ services and extracts</text>
+  <text x="286" y="212" class="fxa-box-p">scope signals.</text>
+
+  <line x1="496" y1="161" x2="518" y2="161" stroke="#B45309" stroke-width="1.8" marker-end="url(#fxa-arr-amber)" />
+
+  <rect x="522" y="102" width="214" height="118" rx="10" fill="#FAF8F5" stroke="#B45309" stroke-width="1.4" />
+  <text x="536" y="123" class="fxa-tag">03 · PROVIDER MATCHING</text>
+  <text x="536" y="144" class="fxa-box-t">Ranked Shortlist</text>
+  <text x="536" y="164" class="fxa-box-p">Matches verified artisans</text>
+  <text x="536" y="180" class="fxa-box-p">by trade category, urban</text>
+  <text x="536" y="196" class="fxa-box-p">proximity, locality, and</text>
+  <text x="536" y="212" class="fxa-box-p">active availability.</text>
+
+  <line x1="736" y1="161" x2="758" y2="161" stroke="#B45309" stroke-width="1.8" marker-end="url(#fxa-arr-amber)" />
+
+  <rect x="762" y="102" width="206" height="118" rx="10" fill="#FFFFFF" stroke="#D0C8BC" stroke-width="1.2" />
+  <text x="776" y="123" class="fxa-tag">04 · BOOKING HANDOFF</text>
+  <text x="776" y="144" class="fxa-box-t">Clarify and Quote</text>
+  <text x="776" y="164" class="fxa-box-p">Client evaluates verified</text>
+  <text x="776" y="180" class="fxa-box-p">profiles; artisan clarifies</text>
+  <text x="776" y="196" class="fxa-box-p">scope and confirms price</text>
+  <text x="776" y="212" class="fxa-box-p">before booking.</text>
+
+  <!-- BOTTOM SECTION: TWO SEPARATE INPUTS FEEDING HUMAN OPERATIONS REVIEW -->
+  <!-- TRACK A: IDENTITY VERIFICATION (DIRECT TO HUMAN REVIEW, SEPARATE FROM GEMINI) -->
+  <rect x="32" y="240" width="504" height="92" rx="10" fill="#EEF2F7" stroke="#C9D6E6" stroke-width="1.3" />
+  <text x="48" y="261" class="fxa-tag-b">IDENTITY VERIFICATION · DIRECT TO OPERATIONS REVIEW (SEPARATE FROM AI)</text>
+  <text x="48" y="282" class="fxa-box-t">Four-Pillar Artisan Vetting Records</text>
+  <text x="48" y="301" class="fxa-box-p">National Identification Number checks, vetted guarantors, proof of address, and</text>
+  <text x="48" y="318" class="fxa-box-p">business records reviewed directly by authorised staff under role-based access.</text>
+
+  <line x1="536" y1="286" x2="626" y2="286" stroke="#1D3557" stroke-width="1.8" marker-end="url(#fxa-arr-slate)" />
+  <text x="581" y="278" class="fxa-arr-lbl" text-anchor="middle">Direct review</text>
+
+  <!-- TRACK B: AI-ASSISTED SCREENING (SEPARATE ADVISORY SIGNAL TO HUMAN REVIEW) -->
+  <rect x="32" y="344" width="504" height="92" rx="10" fill="#FAF8F5" stroke="#1D3557" stroke-width="1.4" />
+  <text x="48" y="365" class="fxa-tag-b">AI-ASSISTED ADMINISTRATIVE SCREENING · ADVISORY SIGNAL ONLY</text>
+  <text x="48" y="386" class="fxa-box-t">Suspicious Account Triage (Gemini API)</text>
+  <text x="48" y="405" class="fxa-box-p">Screens registration patterns and account anomalies in admin queues to flag</text>
+  <text x="48" y="422" class="fxa-box-p">potentially fraudulent accounts for review. <tspan style="font-weight:700; fill:#1D3557;">Advisory only: zero auto-bans.</tspan></text>
+
+  <line x1="536" y1="390" x2="626" y2="390" stroke="#1D3557" stroke-width="1.8" marker-end="url(#fxa-arr-slate)" />
+  <text x="581" y="382" class="fxa-arr-lbl" text-anchor="middle">Advisory flags</text>
+
+  <!-- RIGHT PANEL: ACCOUNTABLE HUMAN OPERATIONS REVIEW -->
+  <rect x="630" y="240" width="338" height="196" rx="10" fill="#141923" />
+  <text x="648" y="266" class="fxa-dark-k" fill="#FDE68A">ACCOUNTABLE HUMAN AUTHORITY</text>
+  <text x="648" y="290" class="fxa-dark-t" fill="#FFFFFF">Human Operations Review</text>
+  <text x="648" y="314" class="fxa-dark-p" fill="#E5E7EB">Authorised administrators assess four-pillar</text>
+  <text x="648" y="333" class="fxa-dark-p" fill="#E5E7EB">verification records alongside separate</text>
+  <text x="648" y="352" class="fxa-dark-p" fill="#E5E7EB">advisory flags from Gemini screening, guard</text>
+  <text x="648" y="371" class="fxa-dark-p" fill="#E5E7EB">against false positives affecting legitimate</text>
+  <text x="648" y="390" class="fxa-dark-p" fill="#E5E7EB">artisans, and hold exclusive authority over</text>
+  <text x="648" y="409" class="fxa-dark-p" fill="#E5E7EB">approvals, suspensions, payouts, and disputes.</text>
+
+  <!-- FOOTER LEGEND -->
+  <rect x="32" y="452" width="936" height="32" rx="6" fill="#FAF8F5" stroke="#E5E0D8" />
+  <text x="48" y="472" class="fxa-foot">Conceptual workflow diagram distinguishing human-reviewed identity verification from internal Gemini matching and screening (Sep 2024 to Feb 2026) and proposed extensions.</text>
+</svg>

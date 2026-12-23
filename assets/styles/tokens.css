@@ -1,0 +1,48 @@
+/*
+ * Justice Momoh — Warm Editorial Monograph Design Tokens
+ * Direction: Warm alabaster paper, deep charcoal ink, personal navy-indigo accent,
+ * and distinctive product-signature accents for Fixstant, Tikit/Dax, and SPRI.
+ * All text/surface pairings verified WCAG 2.1 AA/AAA.
+ */
+
+:root {
+  /* Personal Brand Surfaces & Ink */
+  --paper: #FAF8F5;
+  --surface: #FFFFFF;
+  --surface-warm: #F3EFE9;
+  --ink: #141923;
+  --ink-muted: #475467;
+  --ink-soft: #667085;
+  --rule: #E5E0D8;
+  --rule-strong: #D0C8BC;
+  --accent: #1D3557;
+  --accent-hover: #142640;
+  --accent-tint: #EEF2F7;
+  --dark-canvas: #141923;
+
+  /* Product Signature Chapter Palettes */
+  --fixstant-accent: #B45309;
+  --fixstant-tint: #FDF8F0;
+  --fixstant-rule: #F0DEC4;
+
+  --tikit-accent: #B91C1C;
+  --tikit-tint: #FDF5F3;
+  --tikit-rule: #F3CFC7;
+
+  --spri-accent: #0F5257;
+  --spri-tint: #F2F7F7;
+  --spri-rule: #C6DFDF;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', Consolas, ui-monospace, monospace;
+
+  /* Layout */
+  --max-w: 1140px;
+  --prose-w: 68ch;
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --shadow-soft: 0 2px 10px rgba(20, 25, 35, 0.04), 0 12px 32px rgba(20, 25, 35, 0.04);
+}

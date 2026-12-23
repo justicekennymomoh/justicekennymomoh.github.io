@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-labelledby="dax-modes-title dax-modes-desc">
+  <title id="dax-modes-title">Dax AI Two-Mode Operational Design</title>
+  <desc id="dax-modes-desc">Clear separation between Dax read-only information retrieval and intelligence on the left and human-confirmed operational action preparation on the right.</desc>
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#B91C1C" />
+    </marker>
+    <style>
+      .tdm-kicker { font: 600 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #B91C1C; letter-spacing: 0.04em; }
+      .tdm-h1 { font: 600 21px 'Fraunces', Georgia, serif; fill: #141923; }
+      .tdm-sub { font: 400 13px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .tdm-col-h { font: 700 15px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #141923; }
+      .tdm-pill { font: 700 11px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; }
+      .tdm-pill-r { font: 700 11px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #B91C1C; }
+      .tdm-card-t { font: 600 13.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #141923; }
+      .tdm-card-p { font: 400 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .tdm-dark-t { font: 600 13px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #FFFFFF; }
+      .tdm-dark-p { font: 400 11.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #E5E7EB; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="420" rx="14" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.2" />
+
+  <text x="32" y="38" class="tdm-kicker">Dax AI (Google Gemini API) · Clear Boundary Between Insight and Execution</text>
+  <text x="32" y="66" class="tdm-h1">Two Distinct Modes: Read-Only Intelligence vs. Confirmed Action Preparation</text>
+  <text x="32" y="88" class="tdm-sub">Information retrieval answers questions directly without touching live records; operational changes always pause for explicit human approval.</text>
+
+  <!-- LEFT PANEL: READ-ONLY RETRIEVAL & INTELLIGENCE -->
+  <rect x="32" y="108" width="454" height="284" rx="12" fill="#F2F7F7" stroke="#C8DFDF" stroke-width="1.3" />
+  <text x="52" y="136" class="tdm-pill">MODE A · READ-ONLY (NO RECORD CHANGES)</text>
+  <text x="52" y="160" class="tdm-col-h">Business Intelligence &amp; Natural-Language Queries</text>
+
+  <rect x="52" y="176" width="414" height="58" rx="8" fill="#FFFFFF" stroke="#D2E4E4" />
+  <text x="66" y="198" class="tdm-card-t">Ask Dax: Direct Answers From Live Data</text>
+  <text x="66" y="218" class="tdm-card-p">"What sold out fastest this week?" · "Which bills are still open?"</text>
+
+  <rect x="52" y="244" width="414" height="58" rx="8" fill="#FFFFFF" stroke="#D2E4E4" />
+  <text x="66" y="266" class="tdm-card-t">Smart Reorder Suggestions</text>
+  <text x="66" y="286" class="tdm-card-p">Reads sales velocity per item to flag what to restock and when.</text>
+
+  <rect x="52" y="312" width="414" height="58" rx="8" fill="#FFFFFF" stroke="#D2E4E4" />
+  <text x="66" y="334" class="tdm-card-t">Demand Forecasting</text>
+  <text x="66" y="354" class="tdm-card-p">Estimates next week's sales per store from order history without spreadsheets.</text>
+
+  <!-- RIGHT PANEL: CONTROLLED ACTION PREPARATION -->
+  <rect x="514" y="108" width="454" height="284" rx="12" fill="#FDF5F3" stroke="#F3CCC3" stroke-width="1.3" />
+  <text x="534" y="136" class="tdm-pill-r">MODE B · CONTROLLED EXECUTION (HUMAN-CONFIRMED)</text>
+  <text x="534" y="160" class="tdm-col-h">Operational Action Preparation &amp; Sign-Off</text>
+
+  <rect x="534" y="176" width="414" height="50" rx="8" fill="#FFFFFF" stroke="#F0D0C8" />
+  <text x="548" y="197" class="tdm-card-t">1. Prepare Draft Inside Role Boundaries</text>
+  <text x="548" y="215" class="tdm-card-p">Stages products, menus, or updates with live progress steps.</text>
+
+  <line x1="741" y1="226" x2="741" y2="241" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arr-red)" />
+
+  <rect x="534" y="244" width="414" height="58" rx="8" fill="#2A1212" />
+  <text x="548" y="267" class="tdm-dark-t" fill="#FFFFFF">2. Mandatory Human Confirmation Gate</text>
+  <text x="548" y="287" class="tdm-dark-p" fill="#E5E7EB">"Nothing is saved until you say yes" · Itemised preview · PIN for voids</text>
+
+  <line x1="741" y1="302" x2="741" y2="317" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arr-red)" />
+
+  <rect x="534" y="320" width="414" height="52" rx="8" fill="#FFFFFF" stroke="#F0D0C8" />
+  <text x="548" y="341" class="tdm-card-t">3. Logged Write or Safe Cancellation</text>
+  <text x="548" y="359" class="tdm-card-p">Confirmed actions write to standard pages &amp; activity log; cancel = 0 changes.</text>
+</svg>

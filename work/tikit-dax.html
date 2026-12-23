@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tikit and Dax AI Case Study · Justice Momoh</title>
+  <meta name="description" content="How I worked within a multidisciplinary product team on Tikit business operations, merchant onboarding, operational requirements, and shaping and evaluating Dax AI with the Google Gemini API." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/styles/tokens.css" />
+  <link rel="stylesheet" href="../assets/styles/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="wrap nav-bar" aria-label="Primary navigation">
+      <a class="brand" href="../index.html">Justice Momoh</a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav-links">Menu</button>
+      <div class="nav-links" id="primary-nav-links">
+        <a href="../index.html#work" aria-current="page">Selected Work</a>
+        <a href="../experience.html">Experience</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">CV &amp; Contact</a>
+        <a class="nav-cta" href="../exports/pdf/Justice%20Momoh%20CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="cs-hero theme-tikit">
+      <div class="wrap">
+        <p class="cs-crumb"><a href="../index.html">Home</a> / <a href="../index.html#work">Selected Work</a> / Tikit and Dax AI</p>
+        <p class="kicker">Unified Business Operations · Applied Gemini AI · Operational Risk Controls</p>
+        <h1>Tikit and Dax AI</h1>
+        <p class="cs-intro">As AI Product Developer within a multidisciplinary product team from October 2025 to November 2026, I worked across merchant onboarding, business requirements, and operational workflow design while shaping, grounding, and testing Dax, our Gemini-powered Data and Automation Expert.</p>
+        <dl class="cs-facts">
+          <div class="cs-fact"><dt>Role</dt><dd>AI Product Developer · Part-time, remote</dd></div>
+          <div class="cs-fact"><dt>Period</dt><dd>October 2025 to November 2026</dd></div>
+          <div class="cs-fact"><dt>Team Context</dt><dd>Multidisciplinary product team</dd></div>
+          <div class="cs-fact"><dt>Public Product</dt><dd><a href="https://tikitapp.com/dax" target="_blank" rel="noopener">tikitapp.com/dax</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <article class="cs-article">
+      <div class="wrap">
+        <section class="cs-block">
+          <div class="prose">
+            <h2>The commercial problem in retail and hospitality</h2>
+            <p>Small and medium-sized retail shops, restaurants, cafés, salons, and multi-branch operators rarely lack transaction activity. Their recurring constraint is operational fragmentation. Point-of-sale tills sit apart from inventory spreadsheets, supplier restocking lives in chat threads, customer credit stays in notebooks, and online orders require manual end-of-day reconciliation across branches.</p>
+            <p>Independent industry research confirms how costly that fragmentation is across retail and hospitality commerce. In global retail, IHL Group’s 2023 study <a href="https://www.ihlservices.com/product/retail-inventory-distortion-study-the-good-the-bad-the-ugly-2023/" target="_blank" rel="noopener"><em>Inventory Distortion: The Good, The Bad, The Ugly</em></a> defines inventory distortion as the combined financial loss of out-of-stocks and overstocks and estimates its global cost at US$1.77 trillion annually, comprising US$1.2 trillion in missed sales from out-of-stocks and US$562 billion in overstock markdowns and waste. In hospitality, Square’s <a href="https://squareup.com/us/en/the-bottom-line/series/foc/future-of-restaurants" target="_blank" rel="noopener"><em>The Future of Restaurants: 2025 Edition</em></a> (part of <a href="https://squareup.com/us/en/the-bottom-line/series/foc/future-of-commerce" target="_blank" rel="noopener"><em>The Future of Commerce: 2025 Edition</em></a>) reported that 85% of restaurant leaders planned to invest in technology such as AI and automation within the year, with 77% expecting AI or automation to improve inventory management.</p>
+            <p>In Nigeria, where Tikit engaged merchants alongside wider markets, the gap between mobile device access and integrated operational software is particularly stark. <a href="https://www.pwc.com/ng/en/publications/pwc-msme-survey-2024.html" target="_blank" rel="noopener">PwC Nigeria’s <em>MSME Survey 2024</em></a> reported that 88% of surveyed Nigerian MSMEs used smartphones and 57% used desktops or laptops for business operations, yet only 19% used cloud computing and 14% used specialised business software solutions. These independent publications frame the commercial market context rather than representing Tikit’s own operational metrics, and they reflect four problems our team repeatedly encountered during merchant engagement:</p>
+            <ul>
+              <li><strong>Fragmented software and manual re-entry:</strong> Running checkout, stock tracking, orders, reservations, and staff schedules in separate apps slowed frontline service and introduced reconciliation errors.</li>
+              <li><strong>No single source of truth:</strong> When daily figures sat across spreadsheets, notebooks, and messaging apps, owners struggled to verify what actually happened across branches at closing time.</li>
+              <li><strong>Inventory discrepancies:</strong> Disconnected sales and stock counts caused unexpected stockouts on fast-moving items while slow stock tied up working capital.</li>
+              <li><strong>Delayed business intelligence:</strong> Turning raw transaction logs into actionable reorder or staffing decisions required manual spreadsheet analysis that busy operators rarely had time to maintain.</li>
+            </ul>
+            <p>Tikit began from a straightforward operational need: giving business owners one reliable nightly answer to what happened across their stores that day, then evolving that foundation into an integrated operating platform with an embedded AI assistant.</p>
+          </div>
+        </section>
+
+        <section class="cs-block">
+          <div class="prose">
+            <h2>The unified Tikit operating platform</h2>
+            <p>An operational AI assistant is only as reliable as the records beneath it. Rather than layering conversational AI on top of disconnected spreadsheets, Tikit connects core retail and hospitality workflows into one shared environment under a single login so every checkout, stock adjustment, storefront order, and customer record stays aligned:</p>
+          </div>
+
+          <figure class="showcase-frame">
+            <button type="button" class="visual-trigger" data-zoom-src="../assets/screenshots/tikit/01-tikit-business-modules.png" data-zoom-title="Tikit Business Unified Platform Overview" data-zoom-alt="Authentic public screenshot from tikitapp.com/business showing unified modules for inventory, POS, payments, customers, branches, suppliers, and online storefronts">
+              <img src="../assets/screenshots/tikit/01-tikit-business-modules.png" alt="Authentic public view of Tikit Business showing connected modules for inventory, point of sale, payments, customers, branches, suppliers, and online storefronts" width="1010" height="640" />
+            </button>
+            <figcaption>
+              <span>Current public product view captured from <code>tikitapp.com/business</code> illustrating Tikit’s unified retail and hospitality modules. Wider product suites introduced or expanded after November 2026 are outside my tenure.</span>
+              <button type="button" class="zoom-pill" data-zoom-src="../assets/screenshots/tikit/01-tikit-business-modules.png" data-zoom-title="Tikit Business Platform Overview" data-zoom-alt="Tikit Business platform overview">Full screen</button>
+            </figcaption>
+          </figure>
+
+          <div class="insight-grid">
+            <div class="insight-card">
+              <h3>Point of sale and orders</h3>
+              <p>Processes cash, card, and bank-transfer sales with receipts, invoices, and offline-friendly counter checkout while deducting sold quantities from live inventory automatically.</p>
+            </div>
+            <div class="insight-card">
+              <h3>Inventory, branches and suppliers</h3>
+              <p>Tracks products, variants, barcodes, batch and expiry dates, low-stock alerts, purchase orders, and stock visibility across multiple stores or warehouses.</p>
+            </div>
+            <div class="insight-card">
+              <h3>Storefronts and QR ordering</h3>
+              <p>Generates customer-facing storefronts, promotional landing pages, and pickup, delivery, or table QR links directly from the live catalogue so online orders land in the same dashboard.</p>
+            </div>
+            <div class="insight-card">
+              <h3>Customers, loyalty and reservations</h3>
+              <p>Connects customer profiles, purchase history, store credit, and loyalty programmes with hospitality booking calendars and live table floor plans.</p>
+            </div>
+          </div>
+          <div class="insight-card" style="margin-top:0;">
+            <h3>Staff permissions, workspace tools and reporting</h3>
+            <p>Pairs role-based staff access, shift visibility, and PIN protection for sensitive actions with built-in operational notes, tasks, calendars, and real-time business reporting.</p>
+          </div>
+
+          <figure class="showcase-frame" style="margin-top:22px;">
+            <button type="button" class="visual-trigger" data-zoom-src="../assets/diagrams/tikit-platform-ecosystem.svg" data-zoom-title="Tikit Unified Business Operations Ecosystem" data-zoom-alt="Conceptual ecosystem diagram showing how Tikit connects inventory, point of sale, storefronts, customers, staff, and Dax AI on one operational record">
+              <img src="../assets/diagrams/tikit-platform-ecosystem.svg" alt="Conceptual diagram of Tikit's six integrated operational domains feeding one shared business record" width="1000" height="360" />
+            </button>
+            <figcaption>
+              <span>Conceptual platform map showing how Tikit’s operational modules share one live business record across retail, hospitality, wholesale, and multi-branch teams.</span>
+              <button type="button" class="zoom-pill" data-zoom-src="../assets/diagrams/tikit-platform-ecosystem.svg" data-zoom-title="Tikit Platform Ecosystem" data-zoom-alt="Tikit platform ecosystem diagram">Inspect diagram</button>
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="cs-block">
+          <div class="prose">
+            <h2>Dax AI: built for operational work rather than generic chat</h2>
+            <p><strong>Dax, Data and Automation Expert</strong> was developed with the <strong>Google Gemini API</strong> to operate directly inside Tikit’s business workflows rather than functioning as a standalone chatbot. A generic chat tool forces managers to export spreadsheets, describe context repeatedly, and manually re-enter recommendations into their till or catalogue. Embedding Dax inside Tikit allows operators to move from raw sales and stock records to practical daily decisions inside the same pages they already use.</p>
+            <p>During my October 2025 to November 2026 involvement, Dax focused on core retail and hospitality operations across two complementary modes, which continue to anchor Tikit’s public demonstrations on <code>tikitapp.com/dax</code>:</p>
+            <ul>
+              <li><strong>Natural-language business intelligence (read-only):</strong> Operators ask plain-language questions about sales performance, fast-moving items, open bills, shift close balances, or branch stock and receive grounded answers without modifying operational records. Alongside direct queries, Dax’s retail and hospitality intelligence model includes velocity-based <strong>Smart Suggestions</strong> for stock reorders and <strong>Demand Forecasting</strong> built from store order history.</li>
+              <li><strong>Staged operational action preparation (human-confirmed):</strong> For routine catalogue and administrative tasks such as preparing products, drinks menus, or structured record updates, Dax stages changes inside the operator’s existing workflow, displays live step progress, and pauses at an itemised preview before anything is saved.</li>
+            </ul>
+            <p>Tikit has continued evolving since my departure in November 2026. Current public pages on <code>tikitapp.com</code> also showcase multi-vertical extensions (including <em>Schools</em>, <em>Health</em>, and <em>Teams</em>) and newer public workflows; those subsequent releases and broader product lines are outside my tenure and are not attributed to my role.</p>
+          </div>
+
+          <figure class="showcase-frame">
+            <button type="button" class="visual-trigger" data-zoom-src="../assets/screenshots/tikit/02-dax-business-query.png" data-zoom-title="Ask Dax: Public Business Query Demonstration" data-zoom-alt="Authentic public interactive demonstration on tikitapp.com/dax showing Dax answering What sold best this week with sales figures and a weekend stock follow-up">
+              <img src="../assets/screenshots/tikit/02-dax-business-query.png" alt="Authentic public Ask Dax demonstration answering What sold best this week with item sales volume, weekly change, and stock check prompt" width="1010" height="536" />
+            </button>
+            <figcaption>
+              <span>Current public demonstration from <code>tikitapp.com/dax</code> illustrating Dax’s read-only business query workflow on the Business tab. Adjacent vertical tabs shown on the live site reflect wider product expansion outside my tenure.</span>
+              <button type="button" class="zoom-pill" data-zoom-src="../assets/screenshots/tikit/02-dax-business-query.png" data-zoom-title="Ask Dax Business Query" data-zoom-alt="Ask Dax business query screenshot">Full screen</button>
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="cs-block">
+          <div class="prose">
+            <h2>Conceptual architecture and human-controlled execution</h2>
+            <p>Connecting a large language model to live commercial data requires clear architectural boundaries between reading information and changing business records. In our work integrating the Google Gemini API into Dax, prompt and instruction design, scoped business context grounding, error handling, and confirmation gates worked together so operators kept visibility and control over every workflow.</p>
+          </div>
+
+          <figure class="showcase-frame">
+            <button type="button" class="visual-trigger" data-zoom-src="../assets/diagrams/tikit-dax-architecture.svg" data-zoom-title="Tikit and Dax AI Conceptual Architecture" data-zoom-alt="Conceptual architecture diagram connecting merchant sign-in, permission and context boundaries, Dax with Google Gemini API, read-only intelligence, human-confirmed actions, and unified Tikit operational data">
+              <img src="../assets/diagrams/tikit-dax-architecture.svg" alt="Conceptual architecture showing how merchant permissions, business context, Gemini reasoning, and human confirmation govern Dax interactions" width="1000" height="450" />
+            </button>
+            <figcaption>
+              <span>Conceptual architecture illustrating how user permissions, scoped business context, Gemini reasoning, and the read-versus-write control gate operate without exposing proprietary backend details.</span>
+              <button type="button" class="zoom-pill" data-zoom-src="../assets/diagrams/tikit-dax-architecture.svg" data-zoom-title="Tikit and Dax Conceptual Architecture" data-zoom-alt="Tikit conceptual architecture diagram">Inspect diagram</button>
+            </figcaption>
+          </figure>
+
+          <figure class="showcase-frame">
+            <button type="button" class="visual-trigger" data-zoom-src="../assets/screenshots/tikit/03-dax-confirmation-controls.png" data-zoom-title="Dax Safe by Design: Permission Boundaries and Human Confirmation" data-zoom-alt="Authentic public screenshot from tikitapp.com/dax showing Only what you can see, Nothing changes without you, Every action is on record, and the Drinks menu confirmation dialog">
+              <img src="../assets/screenshots/tikit/03-dax-confirmation-controls.png" alt="Authentic public view on tikitapp.com/dax showing permission boundaries, activity logging, and the itemised confirmation gate before saving menu items" width="890" height="322" />
+            </button>
+            <figcaption>
+              <span>Current public view from <code>tikitapp.com/dax</code> illustrating permission inheritance, activity logging, and the mandatory confirmation prompt before saving menu updates.</span>
+              <button type="button" class="zoom-pill" data-zoom-src="../assets/screenshots/tikit/03-dax-confirmation-controls.png" data-zoom-title="Dax Human Confirmation Gate" data-zoom-alt="Dax human confirmation screenshot">Full screen</button>
+            </figcaption>
+          </figure>
+
+          <div class="prose">
+            <h3>Separating insight from state changes</h3>
+            <p>Four public design principles anchor safe execution in Dax: <strong>permission inheritance</strong> so Dax cannot open pages or data outside the signed-in user’s role, alongside per-user AI toggles and PIN checks for sensitive actions such as voids or discounts; <strong>live step visibility</strong> showing reading, checking, and drafting progress instead of opaque automation; <strong>explicit human confirmation</strong> where every prepared change displays an itemised preview and saves only when confirmed; and <strong>accountable activity logging</strong> recording what was done and for whom alongside standard staff actions.</p>
+          </div>
+        </section>
+
+        <section class="cs-block">
+          <div class="prose">
+            <h2>AI governance, security and technology risk</h2>
+            <p>Giving an AI assistant access to live retail and hospitality records introduces concrete commercial and operational risks. An inaccurate sales summary or hallucinated stock count can trigger poor purchasing decisions; an unintended menu or price edit can distort margin immediately; overly broad permissions can expose branch finances or customer records to unauthorised staff; cross-organisation data leakage would undermine merchant trust; and upstream model or API failures during busy trading hours must fail cleanly without corrupting live tables.</p>
+            <p>Assessing these risks requires distinguishing clearly between publicly demonstrated safeguards, practical design considerations applied during product development, and recommended future assurance measures. None of the controls described below are presented as formal security certification or an independent regulatory audit.</p>
+          </div>
+
+          <div class="three-col" style="margin-top:18px;">
+            <div class="insight-card">
+              <h3>Publicly demonstrated safeguards</h3>
+              <p>Inherited role-based permissions restricting Dax to what the signed-in user can view; per-user AI disable controls; PIN verification for sensitive actions; strict split between read-only answers and confirmed writes; live step transparency; safe cancellation leaving records untouched; and activity logging of confirmed actions.</p>
+            </div>
+            <div class="insight-card">
+              <h3>Governance design considerations</h3>
+              <p>Grounding answers in structured store records to curb unsupported hallucinations; preserving human accountability for pricing, stock adjustments, and voids; scoping operational context strictly to the active merchant workspace; and surfacing plain-language explanations when model responses or saves fail.</p>
+            </div>
+            <div class="insight-card">
+              <h3>Recommended future assurance</h3>
+              <p>Formal automated regression suites covering cross-tenant isolation and permission boundaries; structured accuracy and hallucination benchmarks across financial and stock queries; documented incident playbooks for model outages; and periodic independent security testing as multi-branch adoption scales.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="cs-block">
+          <div class="prose">
+            <h2>My individual contribution</h2>
+            <p>As <strong>AI Product Developer</strong> within a multidisciplinary product team from October 2025 to November 2026, my responsibilities brought together commercial merchant operations, business analysis, and applied AI implementation. Collaborating closely with engineers and product teammates, I led six core areas of work:</p>
+            <ul>
+              <li><strong>Merchant onboarding and adoption support:</strong> I worked directly with retail and hospitality operators to understand their daily stock counts, shift handovers, supplier restocking, pricing habits, and staff permissions, supporting onboarding and identifying friction that slowed practical adoption.</li>
+              <li><strong>Business requirements and operational workflow design:</strong> I captured recurring merchant pain points and translated them into structured product and workflow requirements across point of sale, inventory, customer records, reservations, and staff permissions alongside engineers.</li>
+              <li><strong>Google Gemini API workflow shaping and context grounding:</strong> Collaborating closely with developers, I configured and refined prompts, instruction rules, and structured business context so Dax interpreted store terminology, sales trends, open bills, and operational tasks accurately.</li>
+              <li><strong>AI output evaluation and functional testing:</strong> I tested Dax systematically across realistic closing-time queries, stock checks, and catalogue preparation scenarios, evaluating response accuracy, flagging ambiguous or undesirable behaviours, and working through edge cases with engineers before rollout.</li>
+              <li><strong>Human oversight and operational risk boundaries:</strong> I championed clear separation between read-only intelligence and state-changing actions, checking confirmation flows, cancellation paths, permission limits, and failure explanations so operators remained accountable for live business records.</li>
+              <li><strong>Stakeholder alignment:</strong> I bridged feedback between merchants and technical teammates so product updates addressed everyday trading realities rather than abstract AI demonstrations.</li>
+            </ul>
+            <p style="font-size:14.5px; color:var(--ink-soft);"><em>Scope and market references:</em> This case study reflects my October 2025 to November 2026 role across Tikit’s retail and hospitality platform and Dax AI, excluding post-November 2026 releases and confidential company records. Independent market context draws on <a href="https://www.ihlservices.com/product/retail-inventory-distortion-study-the-good-the-bad-the-ugly-2023/" target="_blank" rel="noopener">IHL Group (2023)</a>, <a href="https://squareup.com/us/en/the-bottom-line/series/foc/future-of-restaurants" target="_blank" rel="noopener">Square (2025)</a>, and <a href="https://www.pwc.com/ng/en/publications/pwc-msme-survey-2024.html" target="_blank" rel="noopener">PwC Nigeria (2024)</a>.</p>
+          </div>
+        </section>
+
+        <nav class="cs-pager" aria-label="Case study navigation">
+          <a href="fixstant.html">← Previous: Fixstant</a>
+          <a href="spri.html">Next: SPRI →</a>
+        </nav>
+      </div>
+    </article>
+
+  </main>
+
+  <dialog id="artifact-zoom-dialog" class="zoom-dialog" aria-modal="true" aria-labelledby="zoom-dialog-title">
+    <div class="dialog-head">
+      <p class="dialog-title" id="zoom-dialog-title" data-dialog-title>Product visual</p>
+      <div class="dialog-actions">
+        <a class="zoom-pill" href="#" target="_blank" rel="noopener" data-dialog-raw>Open image</a>
+        <button type="button" class="dialog-close" data-dialog-close>Close</button>
+      </div>
+    </div>
+    <div class="dialog-body">
+      <img src="" alt="" data-dialog-img />
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Justice Momoh</p>
+        <p class="footer-note">AI governance, technology risk, and applied AI delivery. Based in Dublin, Ireland.</p>
+      </div>
+      <div class="footer-contact">
+        <a href="mailto:lugardjustice21@gmail.com">lugardjustice21@gmail.com</a>
+        <a href="tel:+353834351190">+353 83 435 1190</a>
+        <div class="footer-links-row">
+          <a href="https://www.linkedin.com/in/justice-m-3177581ba" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/justicekennymomoh" target="_blank" rel="noopener">GitHub</a>
+          <a href="../exports/pdf/Justice%20Momoh%20CV.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a href="../contact.html#downloads">Case Studies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

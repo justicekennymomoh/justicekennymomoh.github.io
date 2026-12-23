@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="tikit-eco-title tikit-eco-desc">
+  <title id="tikit-eco-title">Tikit Unified Business Operations Platform</title>
+  <desc id="tikit-eco-desc">Six connected modules inside Tikit replacing disconnected spreadsheets, chats, and standalone tools for retail, hospitality, and multi-branch businesses.</desc>
+  <style>
+    .teco-kicker { font: 600 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #B91C1C; letter-spacing: 0.04em; }
+    .teco-h1 { font: 600 21px 'Fraunces', Georgia, serif; fill: #141923; }
+    .teco-sub { font: 400 13px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+    .teco-num { font: 700 11.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #B91C1C; }
+    .teco-title { font: 700 14.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #141923; }
+    .teco-body { font: 400 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+    .teco-foot { font: 500 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1000" height="360" rx="14" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.2" />
+
+  <text x="32" y="38" class="teco-kicker">Tikit · One Operating Platform for Growing Businesses</text>
+  <text x="32" y="66" class="teco-h1">Replacing Fragmented Tools With One Connected Source of Truth</text>
+  <text x="32" y="88" class="teco-sub">Every sale, stock movement, storefront order, customer record, and staff shift updates the same live operational record.</text>
+
+  <!-- Row 1 -->
+  <rect x="32" y="108" width="298" height="92" rx="10" fill="#FDF5F3" stroke="#F5D0C8" />
+  <text x="48" y="131" class="teco-num">01 · Unified Operations</text>
+  <text x="48" y="152" class="teco-title">Inventory, Branches &amp; Suppliers</text>
+  <text x="48" y="172" class="teco-body">Products, variants, batch tracking, purchase</text>
+  <text x="48" y="188" class="teco-body">orders, branch transfers, and low-stock alerts.</text>
+
+  <rect x="351" y="108" width="298" height="92" rx="10" fill="#FDF5F3" stroke="#F5D0C8" />
+  <text x="367" y="131" class="teco-num">02 · Point of Sale</text>
+  <text x="367" y="152" class="teco-title">In-Store &amp; Remote Checkout</text>
+  <text x="367" y="172" class="teco-body">Cash, card, and transfer sales, receipts, and</text>
+  <text x="367" y="188" class="teco-body">automatic inventory deduction across devices.</text>
+
+  <rect x="670" y="108" width="298" height="92" rx="10" fill="#FDF5F3" stroke="#F5D0C8" />
+  <text x="686" y="131" class="teco-num">03 · Sell Beyond the Counter</text>
+  <text x="686" y="152" class="teco-title">Storefronts, Landing Pages &amp; QR</text>
+  <text x="686" y="172" class="teco-body">Customer storefronts and pickup/table QR links</text>
+  <text x="686" y="188" class="teco-body">generated straight from the live catalogue.</text>
+
+  <!-- Row 2 -->
+  <rect x="32" y="214" width="298" height="92" rx="10" fill="#FAF8F5" stroke="#E5E0D8" />
+  <text x="48" y="237" class="teco-num">04 · Customers &amp; Hospitality</text>
+  <text x="48" y="258" class="teco-title">CRM, Loyalty &amp; Reservations</text>
+  <text x="48" y="278" class="teco-body">Order histories, balances owed, loyalty tiers,</text>
+  <text x="48" y="294" class="teco-body">booking calendars, and live table floor plans.</text>
+
+  <rect x="351" y="214" width="298" height="92" rx="10" fill="#FAF8F5" stroke="#E5E0D8" />
+  <text x="367" y="237" class="teco-num">05 · Team &amp; Workspace</text>
+  <text x="367" y="258" class="teco-title">Staff Roles, Shifts &amp; Tools</text>
+  <text x="367" y="278" class="teco-body">Role permissions, staff PINs, shift visibility,</text>
+  <text x="367" y="294" class="teco-body">plus built-in notes, tasks, and calendars.</text>
+
+  <rect x="670" y="214" width="298" height="92" rx="10" fill="#2A1212" />
+  <text x="686" y="237" class="teco-num" fill="#FCA5A5" style="fill:#FCA5A5;">06 · Business Intelligence &amp; AI</text>
+  <text x="686" y="258" class="teco-title" fill="#FFFFFF" style="fill:#FFFFFF;">Dax: Data &amp; Automation Expert</text>
+  <text x="686" y="278" class="teco-body" fill="#F3D6D6" style="fill:#F3D6D6;">Turns live records into daily answers, reorder</text>
+  <text x="686" y="294" class="teco-body" fill="#F3D6D6" style="fill:#F3D6D6;">insights, forecasts, and confirmed actions.</text>
+
+  <rect x="32" y="318" width="936" height="28" rx="6" fill="#B91C1C" />
+  <text x="48" y="336" class="teco-foot" fill="#FFFFFF">Built for Retail &amp; Fashion · Restaurants &amp; Cafés · Wholesale · Salons &amp; Services · Multi-Branch &amp; Franchise · Online DTC</text>
+</svg>

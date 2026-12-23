@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="spri-story-title spri-story-desc">
+  <title id="spri-story-title">SPRI Five-Stage Decision Assurance Journey</title>
+  <desc id="spri-story-desc">How SPRI preserves human accountability across Register, Review, Decide, Prove, and Reassess so approvals stay linked to exact evidence versions even when policies change later.</desc>
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0F5257" />
+    </marker>
+    <style>
+      .st-kicker { font: 600 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; letter-spacing: 0.04em; }
+      .st-h1 { font: 600 21px 'Fraunces', Georgia, serif; fill: #141923; }
+      .st-sub { font: 400 13px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .st-num { font: 700 11.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #0F5257; }
+      .st-t { font: 700 14.5px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #141923; }
+      .st-p { font: 400 11.8px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #475467; }
+      .st-foot { font: 500 12px 'Plus Jakarta Sans', 'Segoe UI', sans-serif; fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="320" rx="14" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.2" />
+
+  <text x="32" y="38" class="st-kicker">SPRI · Human-Review-First AI Decision Assurance</text>
+  <text x="32" y="66" class="st-h1">Know What Was Approved. Prove Why. Know When the Basis Changes.</text>
+  <text x="32" y="88" class="st-sub">Each stage records a clear business accountability handoff, enforced in PostgreSQL without automated compliance verdicts.</text>
+
+  <!-- 5 Stages -->
+  <rect x="32" y="112" width="170" height="136" rx="10" fill="#F2F7F7" stroke="#C8DFDF" />
+  <text x="46" y="135" class="st-num">01 · Register</text>
+  <text x="46" y="158" class="st-t">Define the Use</text>
+  <text x="46" y="180" class="st-p">Captures the AI system,</text>
+  <text x="46" y="197" class="st-p">specific use case,</text>
+  <text x="46" y="214" class="st-p">accountable owner,</text>
+  <text x="46" y="231" class="st-p">and human oversight.</text>
+
+  <line x1="202" y1="180" x2="220" y2="180" stroke="#0F5257" stroke-width="1.6" marker-end="url(#arr-teal)" />
+
+  <rect x="224" y="112" width="170" height="136" rx="10" fill="#F2F7F7" stroke="#C8DFDF" />
+  <text x="238" y="135" class="st-num">02 · Review</text>
+  <text x="238" y="158" class="st-t">Human Analysis</text>
+  <text x="238" y="180" class="st-p">A named reviewer logs</text>
+  <text x="238" y="197" class="st-p">structured findings,</text>
+  <text x="238" y="214" class="st-p">classification context,</text>
+  <text x="238" y="231" class="st-p">and exact file versions.</text>
+
+  <line x1="394" y1="180" x2="412" y2="180" stroke="#0F5257" stroke-width="1.6" marker-end="url(#arr-teal)" />
+
+  <rect x="416" y="112" width="170" height="136" rx="10" fill="#FAF8F5" stroke="#0F5257" stroke-width="1.6" />
+  <text x="430" y="135" class="st-num">03 · Decide</text>
+  <text x="430" y="158" class="st-t">Immutable Sign-Off</text>
+  <text x="430" y="180" class="st-p">Accountable authority</text>
+  <text x="430" y="197" class="st-p">approves, conditions,</text>
+  <text x="430" y="214" class="st-p">defers, or rejects.</text>
+  <text x="430" y="231" class="st-p">Database blocks edits.</text>
+
+  <line x1="586" y1="180" x2="604" y2="180" stroke="#0F5257" stroke-width="1.6" marker-end="url(#arr-teal)" />
+
+  <rect x="608" y="112" width="170" height="136" rx="10" fill="#F2F7F7" stroke="#C8DFDF" />
+  <text x="622" y="135" class="st-num">04 · Prove</text>
+  <text x="622" y="158" class="st-t">Decision Proof</text>
+  <text x="622" y="180" class="st-p">Freezes rationale,</text>
+  <text x="622" y="197" class="st-p">binding conditions,</text>
+  <text x="622" y="214" class="st-p">names at time acted,</text>
+  <text x="622" y="231" class="st-p">&amp; SHA-256 doc versions.</text>
+
+  <line x1="778" y1="180" x2="796" y2="180" stroke="#0F5257" stroke-width="1.6" marker-end="url(#arr-teal)" />
+
+  <rect x="800" y="112" width="168" height="136" rx="10" fill="#FFFFFF" stroke="#141923" stroke-width="1.6" />
+  <text x="814" y="135" class="st-num">05 · Reassess</text>
+  <text x="814" y="158" class="st-t">Human Judgement</text>
+  <text x="814" y="180" class="st-p">Signals policy or scope</text>
+  <text x="814" y="197" class="st-p">changes without</text>
+  <text x="814" y="214" class="st-p">altering history; a</text>
+  <text x="814" y="231" class="st-p">person decides next.</text>
+
+  <rect x="32" y="268" width="936" height="32" rx="7" fill="#0F5257" />
+  <text x="48" y="289" class="st-foot" fill="#FFFFFF">Database-Enforced Isolation: PostgreSQL Row-Level Security · Least-Privilege Runtime Access · Synthetic Prototype</text>
+</svg>
